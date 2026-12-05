@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nathan Brubaker | Software Developer</title>
+  <meta name="description" content="Nathan Brubaker is a computer science student at Messiah University and a former Software Development Intern at Katapult Engineering.">
+  <meta name="theme-color" content="#ECE8DE">
+
+  <meta property="og:title" content="Nathan Brubaker | Software Developer">
+  <meta property="og:description" content="Computer science student at Messiah University. Former Software Development Intern at Katapult Engineering.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%2316150F'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23ECE8DE'%3Enb%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:wght@400..600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar" id="topbar">
+    <a class="wordmark" href="#top" translate="no">Nathan Brubaker</a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#mosaic">MOSAIC</a>
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+    </nav>
+
+    <div class="topbar__right">
+      <a class="btn" href="#contact">Get in touch</a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="menu-btn__label">Menu</span>
+        <span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" hidden>
+    <nav aria-label="Mobile">
+      <a href="#about">About</a>
+      <a href="#mosaic">MOSAIC</a>
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <main id="main">
+
+    <!-- Hero: a plain introduction -->
+    <section class="intro" id="top" aria-labelledby="intro-title">
+      <h1 class="intro__name" id="intro-title" translate="no">Nathan Brubaker</h1>
+      <p class="intro__lead">
+        I build software for real people: student growth plans for a school, paper trading in a terminal,
+        and a summer of production code as an intern at <span translate="no">Katapult Engineering</span>.
+      </p>
+      <p class="intro__meta">Computer science and economics at Messiah University, class of 2028.</p>
+      <div class="intro__actions">
+        <a class="btn" href="#mosaic">See my work</a>
+        <a class="link" href="assets/Nathan_Brubaker_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+      </div>
+    </section>
+
+    <!-- Skills banner: scrolls continuously; the button pauses it -->
+    <div class="ticker" id="ticker">
+      <div class="ticker__window" aria-label="Languages and tools I use">
+        <div class="ticker__track">
+          <ul class="ticker__list">
+            <li>Python</li><li><em>Java</em></li><li>JavaScript</li><li><em>SQL</em></li>
+            <li>React</li><li><em>Laravel</em></li><li>Node.js</li><li><em>REST APIs</em></li>
+            <li>MySQL</li><li><em>SQLite</em></li><li>Tailwind</li><li><em>Lit</em></li>
+            <li>Pandas</li><li><em>NumPy</em></li><li>CircleCI</li><li><em>Git</em></li>
+          </ul>
+          <ul class="ticker__list" aria-hidden="true">
+            <li>Python</li><li><em>Java</em></li><li>JavaScript</li><li><em>SQL</em></li>
+            <li>React</li><li><em>Laravel</em></li><li>Node.js</li><li><em>REST APIs</em></li>
+            <li>MySQL</li><li><em>SQLite</em></li><li>Tailwind</li><li><em>Lit</em></li>
+            <li>Pandas</li><li><em>NumPy</em></li><li>CircleCI</li><li><em>Git</em></li>
+          </ul>
+        </div>
+      </div>
+      <button class="ticker__toggle" id="ticker-toggle" type="button" aria-pressed="false">Pause</button>
+    </div>
+
+    <!-- About -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <figure class="print reveal">
+        <img src="assets/images/nathan.jpg" width="896" height="1200"
+             alt="Nathan Brubaker smiling in a black button-up shirt, standing in a bright office lobby."
+             loading="lazy" decoding="async">
+      </figure>
+
+      <div class="about__text">
+        <h2 class="h2 reveal" id="about-title">About</h2>
+        <p class="about__lead reveal">
+          I&rsquo;m a computer science student at Messiah University with a minor in economics.
+          I like software that has real people on the other end: a teacher tracking a student&rsquo;s
+          goals, a crew collecting field data, a portfolio that has to balance at the end of the day.
+        </p>
+
+        <dl class="facts reveal">
+          <div><dt>School</dt><dd>Messiah University, Mechanicsburg, PA</dd></div>
+          <div><dt>Degree</dt><dd>B.S. Computer Science, minor in Economics</dd></div>
+          <div><dt>Graduating</dt><dd>May 2028</dd></div>
+          <div><dt>Home</dt><dd>Ephrata, Pennsylvania</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- MOSAIC: its own section, in its own colours -->
+    <section class="mosaic" id="mosaic" aria-labelledby="mosaic-title">
+      <div class="mosaic__tiles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="mosaic__inner">
+        <div class="mosaic__text">
+          <h2 class="mosaic__title reveal" id="mosaic-title" translate="no"><span class="sr-only">MOSAIC</span><span class="mosaic__word" aria-hidden="true"><b>M</b><b>O</b><b>S</b><b>A</b><b>I</b><b>C</b></span></h2>
+          <p class="mosaic__lead reveal">
+            A growth-plan tracker for The King&rsquo;s Table Schoolhouse. Teachers keep each
+            student&rsquo;s individualized goals, classes and progress in one place.
+          </p>
+          <dl class="mosaic__facts reveal">
+            <div><dt>Built for</dt><dd>The King&rsquo;s Table Schoolhouse</dd></div>
+            <div><dt>Team</dt><dd>4 developers</dd></div>
+            <div><dt>Funding</dt><dd>An IEEE grant covered a classroom tablet and a year of hosting</dd></div>
+            <div><dt>Built with</dt><dd>Laravel, React, Inertia, MySQL, Tailwind CSS</dd></div>
+            <div><dt>Year</dt><dd>2026</dd></div>
+          </dl>
+          <!-- TODO: replace with the MOSAIC repository URL -->
+          <a class="mosaic__link reveal" href="https://github.com/Nate-Brubaker" target="_blank" rel="noopener">View the code on GitHub</a>
+        </div>
+
+        <figure class="mosaic__shot reveal">
+          <div class="mosaic__device">
+            <img src="assets/images/mosaicstudents.png" width="2559" height="1292"
+                 alt="MOSAIC's Students screen: a navy sidebar with Overview, Students, Classes and Invites, next to a filterable table of enrolled students and their classes."
+                 loading="lazy" decoding="async">
+          </div>
+          <figcaption>The students view: every enrolled student, filtered by class.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <h2 class="h2 reveal" id="work-title">More projects</h2>
+
+      <div class="work__grid">
+        <article class="reveal card card--a">
+          <a class="card__link" href="https://github.com/Nate-Brubaker/Stock-Market-App" target="_blank" rel="noopener">
+            <div class="card__media card__media--dark">
+              <img src="assets/images/stockmarketapp.png" width="1814" height="794"
+                   alt="Stock Market App running in a terminal: a six-month AAPL price chart, the price up 8.43 percent, and a portfolio panel listing equity, cash and holdings."
+                   loading="lazy" decoding="async">
+            </div>
+            <div class="card__info">
+              <div class="card__row">
+                <h3 class="card__title">Stock Market App</h3>
+                <span class="card__year">2025</span>
+              </div>
+              <p class="card__desc">A terminal app that places trades through Alpaca&rsquo;s paper-trading API, then charts prices and tracks the portfolio with live yFinance data.</p>
+              <p class="card__stack">Python, Pandas, yFinance, Alpaca API, curses</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="reveal card card--b">
+          <a class="card__link" href="https://github.com/Nate-Brubaker" target="_blank" rel="noopener">
+            <div class="card__media card__media--code" aria-hidden="true">
+              <pre class="code" translate="no"><span class="c">-- overdue reservations</span>
+<span class="k">SELECT</span> b.title, u.name, r.due
+<span class="k">FROM</span>   reservations r
+<span class="k">JOIN</span>   books b <span class="k">ON</span> b.id = r.book_id
+<span class="k">JOIN</span>   users u <span class="k">ON</span> u.id = r.user_id
+<span class="k">WHERE</span>  r.due &lt; <span class="s">date('now')</span>;</pre>
+            </div>
+            <div class="card__info">
+              <div class="card__row">
+                <h3 class="card__title">Library Management</h3>
+                <span class="card__year">2025</span>
+              </div>
+              <p class="card__desc">A Java library system I co-built on SQLite. It handles books, accounts, reservations and checkouts.</p>
+              <p class="card__stack">Java, SQLite</p>
+            </div>
+          </a>
+        </article>
+
+        <div class="more reveal">
+          <h3 class="more__title">More on GitHub</h3>
+          <ul class="more__list">
+            <li><a href="https://github.com/Nate-Brubaker/Interact" target="_blank" rel="noopener"><span class="more__name">Interact</span><span class="more__desc">React Native app for practicing social skills</span></a></li>
+            <li><a href="https://github.com/Nate-Brubaker/Wizard-Ai" target="_blank" rel="noopener"><span class="more__name">Wizard AI</span><span class="more__desc">An AI opponent for the card game Wizard</span></a></li>
+            <li><a href="https://github.com/Nate-Brubaker/Networking-Text-Messenger" target="_blank" rel="noopener"><span class="more__name">Text Messenger</span><span class="more__desc">A networked chat client and server</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section experience" id="experience" aria-labelledby="exp-title">
+      <h2 class="h2 reveal" id="exp-title">Experience</h2>
+
+      <article class="job reveal">
+        <div class="job__when">
+          <p class="job__dates">May&ndash;Aug 2026</p>
+          <p>Dillsburg, PA</p>
+        </div>
+        <div class="job__body">
+          <h3 class="job__role">Software Development Intern</h3>
+          <p class="job__org"><a class="link" href="https://katapultengineering.com" target="_blank" rel="noopener" translate="no">Katapult Engineering</a></p>
+          <p class="job__context">
+            Katapult Pro is a pole-attachment platform. Utilities, engineering firms and telecom
+            providers use it for field data collection and make-ready engineering.
+          </p>
+          <ul class="job__list">
+            <li>Built and tested features in Katapult Pro&rsquo;s production codebase.</li>
+            <li>Developed and debugged REST APIs, and fixed bugs in existing functionality.</li>
+            <li>Worked on an Agile/Scrum team, with sprint planning and code reviews alongside experienced developers.</li>
+          </ul>
+          <p class="job__stack">REST APIs, Lit, Polymer, Node.js, CircleCI, Postman, Git</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="skills__side reveal">
+        <h2 class="h2" id="skills-title">Skills</h2>
+        <p class="skills__intro">Grouped by the work I used them for.</p>
+      </div>
+
+      <div class="accordion reveal" data-accordion>
+        <div class="acc">
+          <h3 class="acc__h">
+            <button class="acc__btn" type="button" aria-expanded="true" aria-controls="acc-1" id="acc-1-btn">
+              <span class="acc__title">Full-stack web apps</span><span class="acc__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="acc-1" role="region" aria-labelledby="acc-1-btn">
+            <div class="acc__inner">
+              <p>Laravel and React connected by Inertia, on MySQL and Tailwind. My team of four used this stack to build MOSAIC, from the database to the classroom tablet.</p>
+              <p class="acc__stack">Laravel, React, Inertia, MySQL, Tailwind CSS</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="acc">
+          <h3 class="acc__h">
+            <button class="acc__btn" type="button" aria-expanded="false" aria-controls="acc-2" id="acc-2-btn">
+              <span class="acc__title">APIs and production code</span><span class="acc__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="acc-2" role="region" aria-labelledby="acc-2-btn">
+            <div class="acc__inner">
+              <p>At Katapult I developed and debugged REST APIs and shipped features inside a large production codebase, with CI and code reviews built into the workflow.</p>
+              <p class="acc__stack">REST APIs, Node.js, Lit, Polymer, CircleCI, Postman</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="acc">
+          <h3 class="acc__h">
+            <button class="acc__btn" type="button" aria-expanded="false" aria-controls="acc-3" id="acc-3-btn">
+              <span class="acc__title">Data and automation</span><span class="acc__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="acc-3" role="region" aria-labelledby="acc-3-btn">
+            <div class="acc__inner">
+              <p>Python with Pandas, NumPy and Matplotlib for pulling, cleaning and charting data, like the live market data behind my paper-trading app.</p>
+              <p class="acc__stack">Python, Pandas, NumPy, Matplotlib, yFinance</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="acc">
+          <h3 class="acc__h">
+            <button class="acc__btn" type="button" aria-expanded="false" aria-controls="acc-4" id="acc-4-btn">
+              <span class="acc__title">Coursework</span><span class="acc__icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="acc__panel" id="acc-4" role="region" aria-labelledby="acc-4-btn">
+            <div class="acc__inner">
+              <p>Software Engineering, Data Structures, Database Concepts, Application Development, Programming for User Interaction, Intro to Web Development, Probability and Statistics, Physics II.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="highlights" id="highlights" aria-labelledby="hl-title" aria-roledescription="carousel">
+      <h2 class="sr-only" id="hl-title">Highlights</h2>
+
+      <div class="slides reveal" data-carousel>
+        <figure class="slide is-active" aria-roledescription="slide" aria-label="1 of 3">
+          <blockquote class="slide__quote">Funded by an IEEE grant.</blockquote>
+          <figcaption class="slide__cap">MOSAIC earned IEEE funding for a classroom tablet and a year of hosting at The King&rsquo;s Table Schoolhouse.</figcaption>
+        </figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="2 of 3" hidden>
+          <blockquote class="slide__quote">Shipped to production.</blockquote>
+          <figcaption class="slide__cap">Features, REST APIs and bug fixes for a platform used by utilities, engineering firms and telecom providers, summer 2026.</figcaption>
+        </figure>
+        <figure class="slide" aria-roledescription="slide" aria-label="3 of 3" hidden>
+          <blockquote class="slide__quote">Built as a team.</blockquote>
+          <figcaption class="slide__cap">One of four developers on MOSAIC, and part of sprint planning and code reviews alongside experienced developers at Katapult.</figcaption>
+        </figure>
+      </div>
+
+      <div class="slides__controls reveal">
+        <button class="sq-btn" type="button" data-prev aria-label="Previous highlight"><span aria-hidden="true">←</span></button>
+        <p class="slides__count" aria-live="polite"><span data-current>1</span> of 3</p>
+        <button class="sq-btn" type="button" data-next aria-label="Next highlight"><span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__inner">
+        <h2 class="contact__title reveal" id="contact-title">Have something worth building?</h2>
+        <p class="contact__lead reveal">Internships, projects or a question about my work. Email is the fastest way to reach me.</p>
+
+        <div class="contact__mail reveal">
+          <a class="mail" href="mailto:brubakernathan@icloud.com">brubakernathan@icloud.com</a>
+          <button class="copy" type="button" data-copy="brubakernathan@icloud.com">Copy email</button>
+          <span class="sr-only" aria-live="polite" id="copy-status"></span>
+        </div>
+
+        <ul class="contact__links reveal">
+          <li><a class="link" href="https://linkedin.com/in/nbru2" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a class="link" href="https://github.com/Nate-Brubaker" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a class="link" href="assets/Nathan_Brubaker_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li>
+        </ul>
+      </div>
+
+      <footer class="footer">
+        <span>&copy; <span id="year">2026</span> Nathan Brubaker</span>
+        <span>Built with HTML, CSS and JavaScript</span>
+        <a class="link" href="#top">Back to top</a>
+      </footer>
+    </section>
+  </main>
+
+  <div class="grain" aria-hidden="true"></div>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
