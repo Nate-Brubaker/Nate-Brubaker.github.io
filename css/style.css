@@ -378,8 +378,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
   row-gap: clamp(4rem, 9vh, 6.5rem);
   align-items: start;
 }
-.card--a { grid-column: 1 / span 7; }
-.card--b { grid-column: 8 / -1; margin-top: clamp(5rem, 16vh, 11rem); }
+.card--a { grid-column: 1 / span 6; }
+.card--b { grid-column: 7 / -1; }
 
 .card__link { display: block; }
 .card__media {
@@ -388,6 +388,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border-radius: 4px;
   background: var(--paper-2);
   transition: border-color .3s;
+  /* same frame shape for every project, so cards line up side by side */
+  aspect-ratio: 4 / 3;
+  display: flex; align-items: center; justify-content: center;
 }
 .card__media--dark { background: var(--ink); border-color: var(--ink); }
 .card__media img {
@@ -396,9 +399,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
   box-shadow: 0 24px 48px -26px rgba(22, 21, 15, .55);
 }
 /* phone screenshots: the whole screen in a slim bezel, centred */
-.card__media--phone { display: grid; place-items: center; }
 .card__media--phone img {
-  width: min(100%, 17rem);
+  width: auto;
+  height: 100%;            /* fill the frame's height; width follows the screenshot */
   border: 8px solid var(--ink);
   border-radius: 34px;   /* the screen's corners follow the bezel */
 }
