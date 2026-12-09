@@ -25,7 +25,6 @@
     <a class="wordmark" href="#top" translate="no">Nathan Brubaker</a>
 
     <nav class="nav" aria-label="Primary">
-      <a href="#about">About</a>
       <a href="#mosaic">MOSAIC</a>
       <a href="#work">Projects</a>
       <a href="#experience">Experience</a>
@@ -43,7 +42,6 @@
 
   <div class="mobile-nav" id="mobile-nav" hidden>
     <nav aria-label="Mobile">
-      <a href="#about">About</a>
       <a href="#mosaic">MOSAIC</a>
       <a href="#work">Projects</a>
       <a href="#experience">Experience</a>
@@ -54,18 +52,31 @@
 
   <main id="main">
 
-    <!-- Hero: a plain introduction -->
-    <section class="intro" id="top" aria-labelledby="intro-title">
-      <h1 class="intro__name" id="intro-title" translate="no">Nathan Brubaker</h1>
-      <p class="intro__lead">
-        I study computer science at Messiah University. Last summer I interned at
-        <span translate="no">Katapult Engineering</span>, working on rate limiting for their public API.
-        Right now I&rsquo;m helping build <span translate="no">MOSAIC</span>, a web app for The King&rsquo;s Table Schoolhouse.
-      </p>
-      <p class="intro__meta">Economics minor. Graduating May 2028.</p>
-      <div class="intro__actions">
-        <a class="btn" href="#mosaic">See my work</a>
-        <a class="link" href="assets/Nathan_Brubaker_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+    <!-- Opening: who I am -->
+    <section class="section about" id="top" aria-labelledby="about-title">
+      <figure class="print reveal">
+        <img src="assets/images/nathan.jpg" width="896" height="1200"
+             alt="Nathan Brubaker smiling in a black button-up shirt, standing in a bright office lobby."
+             fetchpriority="high" decoding="async">
+      </figure>
+
+      <div class="about__text">
+        <h1 class="about__name reveal" id="about-title" translate="no">Nathan Brubaker</h1>
+        <p class="about__lead reveal">
+          I&rsquo;m from Ephrata, PA, and study Computer Science at Messiah University, with a minor in Economics. I like building software which directly improves the user's experience. One of my main hobbies is playing instruments (guitar and banjo) and singing with them. I also enjoy playing sports and board games with family and friends.
+        </p>
+
+        <dl class="facts reveal">
+          <div><dt>School</dt><dd>Messiah University, Mechanicsburg, PA</dd></div>
+          <div><dt>Degree</dt><dd>B.S. Computer Science, minor in Economics</dd></div>
+          <div><dt>Graduating</dt><dd>May 2028</dd></div>
+          <div><dt>Home</dt><dd>Ephrata, Pennsylvania</dd></div>
+        </dl>
+
+        <div class="about__actions reveal">
+          <a class="btn" href="#mosaic">See my work</a>
+          <a class="link" href="assets/Nathan_Brubaker_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+        </div>
       </div>
     </section>
 
@@ -89,29 +100,6 @@
       </div>
       <button class="ticker__toggle" id="ticker-toggle" type="button" aria-pressed="false">Pause</button>
     </div>
-
-    <!-- About -->
-    <section class="section about" id="about" aria-labelledby="about-title">
-      <figure class="print reveal">
-        <img src="assets/images/nathan.jpg" width="896" height="1200"
-             alt="Nathan Brubaker smiling in a black button-up shirt, standing in a bright office lobby."
-             loading="lazy" decoding="async">
-      </figure>
-
-      <div class="about__text">
-        <h2 class="h2 reveal" id="about-title">About</h2>
-        <p class="about__lead reveal">
-          I&rsquo;m from Ephrata, PA. I like building software which directly improves the user's experience. One of my main hobbies is playing instruments (guitar and banjo) and singing with them. I also enjoy playing sports and board games with family and friends.
-        </p>
-
-        <dl class="facts reveal">
-          <div><dt>School</dt><dd>Messiah University, Mechanicsburg, PA</dd></div>
-          <div><dt>Degree</dt><dd>B.S. Computer Science, minor in Economics</dd></div>
-          <div><dt>Graduating</dt><dd>May 2028</dd></div>
-          <div><dt>Home</dt><dd>Ephrata, Pennsylvania</dd></div>
-        </dl>
-      </div>
-    </section>
 
     <!-- MOSAIC: its own section, in its own colours -->
     <section class="mosaic" id="mosaic" aria-labelledby="mosaic-title">
