@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:wght@400..600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=2026-12-09">
+  <link rel="stylesheet" href="css/style.css?v=2026-12-09-4">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -108,16 +108,22 @@
         <div class="mosaic__text">
           <h2 class="mosaic__title reveal" id="mosaic-title" translate="no"><span class="sr-only">MOSAIC</span><span class="mosaic__word" aria-hidden="true"><b>M</b><b>O</b><b>S</b><b>A</b><b>I</b><b>C</b></span></h2>
           <p class="mosaic__lead reveal">
-            A web app that tracks each student&rsquo;s Individualized Growth Plan at The King&rsquo;s Table
-            Schoolhouse. Four of us are building it, and it&rsquo;s already live.
+            Tracks each student&rsquo;s growth plan at The King&rsquo;s Table Schoolhouse.
+            It&rsquo;s live, and four of us are building it.
           </p>
-          <dl class="mosaic__facts reveal">
-            <div><dt>What I built</dt><dd>The attendance feature, from the Laravel model and controller to the React views. I also wrote the database migrations, made a reusable calendar component and added pagination to the activity and check-in lists so they stay fast.</dd></div>
-            <div><dt>Team</dt><dd>4 developers</dd></div>
-            <div><dt>Funding</dt><dd>An IEEE grant paid for a classroom tablet and a year of hosting</dd></div>
-            <div><dt>Built with</dt><dd>Laravel, React, Inertia.js, MySQL, Tailwind CSS</dd></div>
-            <div><dt>When</dt><dd>2026 to now</dd></div>
-          </dl>
+          <div class="mosaic__mine reveal">
+            <h3 class="mosaic__sub">What I built</h3>
+            <ul class="mosaic__list">
+              <li>Attendance, from the database to the React views</li>
+              <li>The database migrations</li>
+              <li>A reusable calendar component</li>
+              <li>Pagination for activity and check-ins</li>
+            </ul>
+          </div>
+          <div class="reveal">
+            <ul class="tags"><li>Laravel</li><li>React</li><li>Inertia.js</li><li>MySQL</li><li>Tailwind CSS</li></ul>
+            <p class="mosaic__note">Funded by an IEEE grant. 2026 to now.</p>
+          </div>
           <div class="mosaic__links reveal">
             <a class="mosaic__link" href="https://tktsmosaic.com" target="_blank" rel="noopener" translate="no">tktsmosaic.com</a>
             <a class="mosaic__link" href="https://github.com/manny-moon/MOSAIC" target="_blank" rel="noopener">Code on GitHub</a>
@@ -179,6 +185,7 @@
     </section>
 
     <!-- Experience -->
+    <div class="band">
     <section class="section experience" id="experience" aria-labelledby="exp-title">
       <h2 class="h2 reveal" id="exp-title">Experience</h2>
 
@@ -193,119 +200,43 @@
           <p class="job__org"><a class="link" href="https://katapultengineering.com" target="_blank" rel="noopener" translate="no">Katapult Engineering</a></p>
           <p class="job__context">I spent the summer on Katapult Pro&rsquo;s v3 REST API.</p>
           <ul class="job__list">
-            <li>Built the Extended API tier that comes with private-server plans. It removes token rate limits and opens up endpoints that need more capacity.</li>
-            <li>Added token-bucket rate limiting to the whole public API. Each call costs tokens based on its size in bytes, and every user&rsquo;s bucket refills each minute, so no one can overload the shared server.</li>
-            <li>Built a shared token pool for each company in Firebase. Requests stop when a company runs out, and the company gets an email when it&rsquo;s getting close.</li>
-            <li>Tracked where each user last clicked and added get and set endpoints for it, so an API call can move a user around the platform in real time.</li>
+            <li><strong>Extended API tier</strong> for private-server plans, with no rate limits and more endpoints</li>
+            <li><strong>Rate limiting</strong> across the public API, with each call charged by its size</li>
+            <li><strong>Company token pools</strong> in Firebase that email the company before it runs out</li>
+            <li><strong>Location endpoints</strong> so an API call can move a user around the platform live</li>
           </ul>
-          <p class="job__stack">JavaScript, Firebase, Node.js, Lit, Polymer, CircleCI, Postman, Git</p>
+          <ul class="tags"><li>JavaScript</li><li>Firebase</li><li>Node.js</li><li>Lit</li><li>Polymer</li><li>CircleCI</li><li>Postman</li><li>Git</li></ul>
         </div>
       </article>
     </section>
+    </div>
 
     <!-- Skills -->
     <section class="section skills" id="skills" aria-labelledby="skills-title">
-      <div class="skills__side reveal">
-        <h2 class="h2" id="skills-title">Skills</h2>
-        <p class="skills__intro">Grouped by the work I used them for.</p>
-      </div>
-
-      <div class="accordion reveal" data-accordion>
-        <div class="acc">
-          <h3 class="acc__h">
-            <button class="acc__btn" type="button" aria-expanded="true" aria-controls="acc-1" id="acc-1-btn">
-              <span class="acc__title">Web apps</span><span class="acc__icon" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="acc__panel" id="acc-1" role="region" aria-labelledby="acc-1-btn">
-            <div class="acc__inner">
-              <p>Laravel and React with Inertia.js, on MySQL and Tailwind. It&rsquo;s the MOSAIC stack and the one I know best.</p>
-              <p class="acc__stack">PHP, Laravel, React, Inertia.js, MySQL, Tailwind CSS</p>
-            </div>
-          </div>
+      <h2 class="h2 reveal" id="skills-title">Skills</h2>
+      <div class="skills__grid">
+        <div class="skill reveal">
+          <h3 class="skill__title">Web apps</h3>
+          <p class="skill__where">Used in MOSAIC</p>
+          <ul class="tags"><li>PHP</li><li>Laravel</li><li>React</li><li>Inertia.js</li><li>MySQL</li><li>Tailwind CSS</li></ul>
         </div>
-
-        <div class="acc">
-          <h3 class="acc__h">
-            <button class="acc__btn" type="button" aria-expanded="false" aria-controls="acc-2" id="acc-2-btn">
-              <span class="acc__title">APIs</span><span class="acc__icon" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="acc__panel" id="acc-2" role="region" aria-labelledby="acc-2-btn">
-            <div class="acc__inner">
-              <p>At Katapult I wrote API features in JavaScript on Firebase: rate limiting, usage pools and new endpoints. Everything went through CircleCI and code review before it shipped.</p>
-              <p class="acc__stack">JavaScript, Node.js, Firebase, Lit, Polymer, CircleCI, Postman</p>
-            </div>
-          </div>
+        <div class="skill reveal">
+          <h3 class="skill__title">APIs</h3>
+          <p class="skill__where">Used in Katapult</p>
+          <ul class="tags"><li>JavaScript</li><li>Node.js</li><li>Firebase</li><li>Lit</li><li>Polymer</li><li>CircleCI</li><li>Postman</li></ul>
         </div>
-
-        <div class="acc">
-          <h3 class="acc__h">
-            <button class="acc__btn" type="button" aria-expanded="false" aria-controls="acc-3" id="acc-3-btn">
-              <span class="acc__title">Mobile</span><span class="acc__icon" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="acc__panel" id="acc-3" role="region" aria-labelledby="acc-3-btn">
-            <div class="acc__inner">
-              <p>Interact is written in React Native with Expo. Supabase handles accounts and data, and the Anthropic and OpenAI APIs run the conversation trainer.</p>
-              <p class="acc__stack">React Native, Expo, Supabase, Anthropic API, OpenAI API</p>
-            </div>
-          </div>
+        <div class="skill reveal">
+          <h3 class="skill__title">Mobile</h3>
+          <p class="skill__where">Used in Interact</p>
+          <ul class="tags"><li>React Native</li><li>Expo</li><li>Supabase</li><li>Anthropic API</li><li>OpenAI API</li></ul>
         </div>
-
-        <div class="acc">
-          <h3 class="acc__h">
-            <button class="acc__btn" type="button" aria-expanded="false" aria-controls="acc-4" id="acc-4-btn">
-              <span class="acc__title">Python</span><span class="acc__icon" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="acc__panel" id="acc-4" role="region" aria-labelledby="acc-4-btn">
-            <div class="acc__inner">
-              <p>My stock app uses Pandas and yFinance for market data, with a curses interface and asciichartpy for the charts.</p>
-              <p class="acc__stack">Python, Pandas, yFinance, curses, asciichartpy</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="acc">
-          <h3 class="acc__h">
-            <button class="acc__btn" type="button" aria-expanded="false" aria-controls="acc-5" id="acc-5-btn">
-              <span class="acc__title">Coursework</span><span class="acc__icon" aria-hidden="true"></span>
-            </button>
-          </h3>
-          <div class="acc__panel" id="acc-5" role="region" aria-labelledby="acc-5-btn">
-            <div class="acc__inner">
-              <p>Data Structures, Database Concepts, Software Engineering, Application Development, Programming for User Interaction, Probability and Statistics.</p>
-            </div>
-          </div>
+        <div class="skill reveal">
+          <h3 class="skill__title">Python</h3>
+          <p class="skill__where">Used in Stock Market App</p>
+          <ul class="tags"><li>Python</li><li>Pandas</li><li>yFinance</li><li>curses</li><li>asciichartpy</li></ul>
         </div>
       </div>
-    </section>
-
-    <!-- Highlights -->
-    <section class="highlights" id="highlights" aria-labelledby="hl-title" aria-roledescription="carousel">
-      <h2 class="sr-only" id="hl-title">Highlights</h2>
-
-      <div class="slides reveal" data-carousel>
-        <figure class="slide is-active" aria-roledescription="slide" aria-label="1 of 3">
-          <blockquote class="slide__quote">MOSAIC is live.</blockquote>
-          <figcaption class="slide__cap">The King&rsquo;s Table Schoolhouse uses it at tktsmosaic.com. An IEEE grant paid for a classroom tablet and a year of hosting.</figcaption>
-        </figure>
-        <figure class="slide" aria-roledescription="slide" aria-label="2 of 3" hidden>
-          <blockquote class="slide__quote">Every API call counts.</blockquote>
-          <figcaption class="slide__cap">Since summer 2026, each call to Katapult Pro&rsquo;s public API draws from a token bucket I built.</figcaption>
-        </figure>
-        <figure class="slide" aria-roledescription="slide" aria-label="3 of 3" hidden>
-          <blockquote class="slide__quote">Practice the hard conversations.</blockquote>
-          <figcaption class="slide__cap">Interact&rsquo;s AI trainer plays a hiring manager or a new contact, then scores how you did.</figcaption>
-        </figure>
-      </div>
-
-      <div class="slides__controls reveal">
-        <button class="sq-btn" type="button" data-prev aria-label="Previous highlight"><span aria-hidden="true">←</span></button>
-        <p class="slides__count" aria-live="polite"><span data-current>1</span> of 3</p>
-        <button class="sq-btn" type="button" data-next aria-label="Next highlight"><span aria-hidden="true">→</span></button>
-      </div>
+      <p class="skills__courses reveal"><strong>Coursework:</strong> Data Structures, Database Concepts, Software Engineering, Application Development, Programming for User Interaction, Probability and Statistics.</p>
     </section>
 
     <!-- Contact -->
@@ -336,6 +267,6 @@
   </main>
 
   <div class="grain" aria-hidden="true"></div>
-  <script src="js/main.js?v=2026-12-09" defer></script>
+  <script src="js/main.js?v=2026-12-09-4" defer></script>
 </body>
 </html>

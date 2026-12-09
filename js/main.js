@@ -8,6 +8,11 @@
   const doc = document.documentElement;
   doc.classList.add("js");
 
+  // Always open at the top of the page (browsers otherwise restore the old
+  // scroll position on reload), unless the link points at a section.
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  if (!location.hash) window.scrollTo(0, 0);
+
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const desktop = window.matchMedia("(min-width: 901px)");
 
@@ -100,52 +105,7 @@
     });
   }
 
-  /* ---------- 7. Accordion (one open at a time) ---------- */
-  document.querySelectorAll("[data-accordion]").forEach((acc) => {
-    const items = [...acc.querySelectorAll(".acc")];
-    const sync = (item, open) => {
-      item.classList.toggle("is-open", open);
-      item.querySelector(".acc__btn").setAttribute("aria-expanded", String(open));
-    };
-    items.forEach((item) => {
-      const btn = item.querySelector(".acc__btn");
-      sync(item, btn.getAttribute("aria-expanded") === "true");
-      btn.addEventListener("click", () => {
-        const willOpen = !item.classList.contains("is-open");
-        items.forEach((other) => sync(other, other === item ? willOpen : false));
-      });
-    });
-  });
-
-  /* ---------- 8. Highlights carousel ---------- */
-  document.querySelectorAll("[data-carousel]").forEach((root) => {
-    const slides = [...root.querySelectorAll(".slide")];
-    const section = root.closest("section");
-    const counter = section.querySelector("[data-current]");
-    let index = 0;
-
-    const show = (i) => {
-      index = (i + slides.length) % slides.length;
-      slides.forEach((s, k) => {
-        const active = k === index;
-        s.classList.toggle("is-active", active);
-        s.setAttribute("aria-hidden", String(!active));
-        s.inert = !active;
-      });
-      counter.textContent = String(index + 1);
-    };
-
-    slides.forEach((s) => { s.hidden = false; });
-    show(0);
-    section.querySelector("[data-prev]").addEventListener("click", () => show(index - 1));
-    section.querySelector("[data-next]").addEventListener("click", () => show(index + 1));
-    section.addEventListener("keydown", (e) => {
-      if (e.key === "ArrowLeft") show(index - 1);
-      if (e.key === "ArrowRight") show(index + 1);
-    });
-  });
-
-  /* ---------- 9. Copy email (announced to screen readers) ---------- */
+  /* ---------- 7. Copy email (announced to screen readers) ---------- */
   const status = document.getElementById("copy-status");
   document.querySelectorAll("[data-copy]").forEach((btn) => {
     const original = btn.textContent;
@@ -166,7 +126,7 @@
     });
   });
 
-  /* ---------- 10. Year ---------- */
+  /* ---------- 8. Year ---------- */
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 })();
