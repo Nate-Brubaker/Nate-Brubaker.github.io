@@ -97,7 +97,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 
 /* Underline that draws in on hover (transform only) */
-.link, .mail, .card__title, .more__name { position: relative; }
+.link, .mail, .card__title { position: relative; }
 .link::after, .mail::after {
   content: ""; position: absolute; left: 0; right: 0; bottom: -.1em; height: 1px;
   background: currentColor;
@@ -380,7 +380,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .card--a { grid-column: 1 / span 7; }
 .card--b { grid-column: 8 / -1; margin-top: clamp(5rem, 16vh, 11rem); }
-.more    { grid-column: 2 / span 6; }
 
 .card__link { display: block; }
 .card__media {
@@ -396,19 +395,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border-radius: 3px;
   box-shadow: 0 24px 48px -26px rgba(22, 21, 15, .55);
 }
-.card__media--code { display: flex; align-items: center; min-height: 14rem; }
-.code {
-  margin: 0;
-  font-family: var(--f-code);
-  font-size: clamp(.68rem, .95vw, .82rem);
-  line-height: 1.8;
-  white-space: pre;
-  overflow-x: auto;
+/* phone screenshots: the whole screen in a slim bezel, centred */
+.card__media--phone { display: grid; place-items: center; }
+.card__media--phone img {
+  width: min(100%, 17rem);
+  border: 8px solid var(--ink);
+  border-radius: 34px;   /* the screen's corners follow the bezel */
 }
-.code .k { color: var(--accent-ink); }
-.code .s { color: #2F6B45; }
-.code .c { color: var(--muted); }
-
 .card__info { padding-top: 1.25rem; }
 .card__row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
 .card__title {
@@ -425,20 +418,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .card__link:hover .card__media { border-color: var(--ink); }
 .card__link:hover .card__title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; text-decoration-color: var(--accent); }
 
-.more__title {
-  font-family: var(--f-display);
-  font-weight: 400;
-  font-size: var(--s2);
-  letter-spacing: -.02em;
-  margin-bottom: .75rem;
-}
-.more__list li { border-top: 1px solid var(--rule); }
-.more__list li:last-child { border-bottom: 1px solid var(--rule); }
-.more__list a { display: block; padding: 1rem 0; }
-.more__name { display: block; font-weight: 500; }
-.more__desc { display: block; color: var(--muted); font-size: .92rem; }
-.more__list a:hover .more__name { color: var(--accent-ink); }
-
 /* ---------- Experience ---------- */
 .experience {
   display: grid;
@@ -448,6 +427,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .experience .h2 { grid-column: 1 / -1; margin-bottom: clamp(1rem, 3vh, 2rem); }
 .job { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; }
 .job__when { grid-column: 1 / span 3; color: var(--muted); }
+.job__logo { width: min(100%, 9.5rem); margin-bottom: 1.25rem; }
 .job__dates { color: var(--ink); font-variant-numeric: tabular-nums; }
 .job__body { grid-column: 4 / span 8; }
 .job__role {
@@ -657,10 +637,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .js .print.reveal.is-in:hover { transform: rotate(0deg) translateY(-4px); transition-delay: 0s; }
 
 /* screenshots grow into their frames (scale below 1, so nothing crops) */
-.js .card.reveal .card__media img,
-.js .card.reveal .code { transform: scale(.92); transition: transform 1.4s var(--ease) .15s; }
-.js .card.reveal.is-in .card__media img,
-.js .card.reveal.is-in .code { transform: none; }
+.js .card.reveal .card__media img { transform: scale(.92); transition: transform 1.4s var(--ease) .15s; }
+.js .card.reveal.is-in .card__media img { transform: none; }
 
 /* MOSAIC: letters drop in like tiles; the device swings into place */
 .js .mosaic__title.reveal { opacity: 1; transform: none; }
@@ -686,7 +664,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
    ========================================================================== */
 @media (max-width: 1100px) {
   .mosaic__text, .mosaic__shot { grid-column: 1 / -1; }
-  .more { grid-column: 1 / -1; }
 }
 
 @media (max-width: 900px) {
@@ -695,7 +672,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .menu-btn { display: inline-flex; }
 
   .about, .experience, .skills, .work__grid { grid-template-columns: 1fr; }
-  .print, .about__text, .card--a, .card--b, .more,
+  .print, .about__text, .card--a, .card--b,
   .skills__side, .accordion, .experience .h2 { grid-column: 1; margin-top: 0; }
   .print { max-width: 24rem; margin: 0 auto 1.5rem; }
   .job { grid-template-columns: 1fr; gap: .75rem; }

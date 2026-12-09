@@ -170,34 +170,21 @@
         </article>
 
         <article class="reveal card card--b">
-          <a class="card__link" href="https://github.com/Nate-Brubaker" target="_blank" rel="noopener">
-            <div class="card__media card__media--code" aria-hidden="true">
-              <pre class="code" translate="no"><span class="c">-- overdue reservations</span>
-<span class="k">SELECT</span> b.title, u.name, r.due
-<span class="k">FROM</span>   reservations r
-<span class="k">JOIN</span>   books b <span class="k">ON</span> b.id = r.book_id
-<span class="k">JOIN</span>   users u <span class="k">ON</span> u.id = r.user_id
-<span class="k">WHERE</span>  r.due &lt; <span class="s">date('now')</span>;</pre>
+          <a class="card__link" href="https://github.com/Nate-Brubaker/Interact" target="_blank" rel="noopener">
+            <div class="card__media card__media--phone">
+              <img src="assets/images/InteractScreenshot.png" width="646" height="1150"
+                   alt="Interact's trainer screen: &ldquo;Who do you want to talk to?&rdquo; above Marcus, a hiring manager character who asks you to walk him through your background, with a Talk to Marcus button."
+                   loading="lazy" decoding="async">
             </div>
             <div class="card__info">
               <div class="card__row">
-                <h3 class="card__title">Library Management</h3>
-                <span class="card__year">2025</span>
+                <h3 class="card__title" translate="no">Interact</h3>
               </div>
-              <p class="card__desc">A Java library system I co-built on SQLite. It handles books, accounts, reservations and checkouts.</p>
-              <p class="card__stack">Java, SQLite</p>
+              <p class="card__desc">A React Native app for practicing social skills. Pick a character, like a hiring manager in a job interview, and talk the conversation through out loud.</p>
+              <p class="card__stack">React Native</p>
             </div>
           </a>
         </article>
-
-        <div class="more reveal">
-          <h3 class="more__title">More on GitHub</h3>
-          <ul class="more__list">
-            <li><a href="https://github.com/Nate-Brubaker/Interact" target="_blank" rel="noopener"><span class="more__name">Interact</span><span class="more__desc">React Native app for practicing social skills</span></a></li>
-            <li><a href="https://github.com/Nate-Brubaker/Wizard-Ai" target="_blank" rel="noopener"><span class="more__name">Wizard AI</span><span class="more__desc">An AI opponent for the card game Wizard</span></a></li>
-            <li><a href="https://github.com/Nate-Brubaker/Networking-Text-Messenger" target="_blank" rel="noopener"><span class="more__name">Text Messenger</span><span class="more__desc">A networked chat client and server</span></a></li>
-          </ul>
-        </div>
       </div>
     </section>
 
@@ -207,6 +194,7 @@
 
       <article class="job reveal">
         <div class="job__when">
+          <img class="job__logo" src="assets/images/katapult-logo.png" width="1192" height="388" alt="" loading="lazy" decoding="async">
           <p class="job__dates">May&ndash;Aug 2026</p>
           <p>Dillsburg, PA</p>
         </div>
