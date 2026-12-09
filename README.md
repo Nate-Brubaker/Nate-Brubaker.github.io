@@ -2,7 +2,7 @@
 
 Personal portfolio site, written in plain HTML, CSS and JavaScript with no framework or build step. Hosted on GitHub Pages.
 
-**Live site:** https://nate-brubaker.github.io/PortfolioPage/
+**Live site:** https://nate-brubaker.github.io/
 
 ## Run locally
 
